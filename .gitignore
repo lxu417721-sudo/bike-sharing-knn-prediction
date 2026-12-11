@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+*.csv
+!outputs/進階驗證評估指標表_中文版.csv
+!outputs/knn_evaluation_summary.csv
+*.png
+!outputs/*.png
+.DS_Store
+Thumbs.db
